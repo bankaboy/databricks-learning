@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Medallion architecture in the stock lab</title>
+  <desc id="desc">Bronze captures Yahoo Finance snapshots. Silver validates daily bars. Gold summarizes those bars by month.</desc>
+  <rect width="880" height="300" rx="20" fill="#111b2e"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="36" y="46" fill="#f8fafc" font-size="26" font-weight="700">From Yahoo Finance to a monthly summary</text>
+    <text x="36" y="76" fill="#cbd5e1" font-size="16">Three managed Delta layers in Databricks</text>
+    <g fill="#1e293b" stroke="#475569">
+      <rect x="36" y="104" width="240" height="156" rx="14"/>
+      <rect x="320" y="104" width="240" height="156" rx="14"/>
+      <rect x="604" y="104" width="240" height="156" rx="14"/>
+    </g>
+    <g fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M286 182h24m-8-7 8 7-8 7"/>
+      <path d="M570 182h24m-8-7 8 7-8 7"/>
+    </g>
+    <g font-size="14" font-weight="700">
+      <text x="56" y="138" fill="#fdba74">01 · BRONZE</text>
+      <text x="340" y="138" fill="#e2e8f0">02 · SILVER</text>
+      <text x="624" y="138" fill="#fcd34d">03 · GOLD</text>
+    </g>
+    <g fill="#f8fafc" font-size="22" font-weight="700">
+      <text x="56" y="176">Store snapshots</text>
+      <text x="340" y="176">Validate bars</text>
+      <text x="624" y="176">Summarize by month</text>
+    </g>
+    <g fill="#cbd5e1" font-size="16">
+      <text x="56" y="210">One payload per ticker</text>
+      <text x="56" y="232">in each fetched batch.</text>
+      <text x="340" y="210">One clean daily row</text>
+      <text x="340" y="232">per ticker in this lab.</text>
+      <text x="624" y="210">Session count, price range,</text>
+      <text x="624" y="232">volume, and close change.</text>
+    </g>
+  </g>
+</svg>
